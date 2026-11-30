@@ -1,0 +1,19 @@
+{
+    "name": "banco-virtual/core-banking",
+    "description": "Core Banking System do Banco Virtual - protótipo em PHP 8 orientado a objetos",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "BancoVirtual\\": "src/"
+        }
+    },
+    "scripts": {
+        "servidor": "php -S localhost:8000 -t public",
+        "demo": "php bin/demo.php",
+        "testes": "php tests/executar.php"
+    }
+}

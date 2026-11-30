@@ -1,0 +1,8 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        { "name": "Demo (CLI)", "type": "php", "request": "launch", "program": "${workspaceFolder}/bin/demo.php" },
+        { "name": "Terminal interativo", "type": "php", "request": "launch", "program": "${workspaceFolder}/bin/banco.php", "externalConsole": true },
+        { "name": "Servidor web", "type": "php", "request": "launch", "runtimeArgs": ["-S", "localhost:8000", "-t", "public"], "serverReadyAction": { "pattern": "Development Server \\(http://localhost:([0-9]+)\\) started", "uriFormat": "http://localhost:%s", "action": "openExternally" } }
+    ]
+}
