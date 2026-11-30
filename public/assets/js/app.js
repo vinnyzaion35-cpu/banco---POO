@@ -610,7 +610,7 @@ function itemTransacao(t, i, destacarId) {
     const classe = t.credito ? 'credito' : 'debito';
     const valor = estado.saldoOculto ? 'R$ ••••' : `${t.credito ? '+' : '−'} ${t.valor_formatado}`;
     const titulo = t.descricao && t.descricao !== t.rotulo ? t.descricao : t.rotulo;
-    const subtitulo = t.descricao && t.descricao !== t.rotulo ? `${t.rotulo} · ${dataHora(t.data_hora, { timeStyle: 'short' })}` : dataHora(t.data_hora);
+    const subtitulo = t.descricao && t.descricao !== t.rotulo ? `${t.rotulo} · ${dataHora(t.data_hora)}` : dataHora(t.data_hora);
     return `<li class="transacao ${t.id === destacarId ? 'nova' : ''}" style="--i:${i}" data-transacao="${t.id}" tabindex="0">
         <span class="transacao-icone ${classe}">${icone(iconeTransacao(t))}</span>
         <span class="transacao-info"><strong>${escapar(titulo)}</strong><small>${escapar(subtitulo)}</small></span>
