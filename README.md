@@ -26,6 +26,14 @@ php -S localhost:8000
 ```
 Depois abra **http://localhost:8000**.
 
+## Rodando pelo VS Code
+
+1. Abra a pasta do projeto em **Arquivo → Abrir Pasta**.
+2. Aperte **Ctrl + Shift + B** para rodar o `terminal.php`.
+3. Para abrir no navegador, vá em **Terminal → Executar Tarefa → Abrir no navegador (localhost:8000)** e acesse http://localhost:8000.
+
+Se o VS Code disser que não encontrou o `php`, o PHP não está instalado ou não está no PATH.
+
 ## Requisitos atendidos
 
 | Requisito | Onde está |

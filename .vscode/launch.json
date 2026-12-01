@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Rodar no terminal",
+            "type": "php",
+            "request": "launch",
+            "program": "${workspaceFolder}/terminal.php",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Abrir no navegador",
+            "type": "php",
+            "request": "launch",
+            "runtimeArgs": ["-S", "localhost:8000"],
+            "cwd": "${workspaceFolder}",
+            "serverReadyAction": {
+                "pattern": "Development Server \\(http://localhost:([0-9]+)\\) started",
+                "uriFormat": "http://localhost:%s",
+                "action": "openExternally"
+            }
+        }
+    ]
+}
